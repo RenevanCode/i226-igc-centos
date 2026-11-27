@@ -1,0 +1,7 @@
+# 统一文本换行符，避免在 Windows 检出后被改成 CRLF 导致 .patch 在 Linux 上无法应用
+* text=auto eol=lf
+
+# 二进制文件不做换行转换
+*.rpm binary
+*.gz  binary
+*.xz  binary
