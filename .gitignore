@@ -1,0 +1,22 @@
+# 构建产物
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+.tmp_versions/
+modules.order
+Module.symvers
+
+# 内核源码包与中间文件（体积过大，不入库）
+*.src.rpm
+*.src.cpio
+linux-*.tar
+linux-*.tar.xz
+linux-*.tar.gz
+
+# 备份与临时文件
+*.bak
+*.orig
+*.rej
